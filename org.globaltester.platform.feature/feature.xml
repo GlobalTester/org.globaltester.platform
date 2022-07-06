@@ -378,4 +378,24 @@ to develop test suites for them.
          install-size="0"
          version="0.0.0"/>
 
+   <plugin
+         id="org.eclipse.equinox.concurrent"
+         download-size="0"
+         install-size="0"
+         version="0.0.0"
+         unpack="false"/>
+
+   <plugin
+         id="org.globaltester.lib.smartcardio"
+         download-size="0"
+         install-size="0"
+         version="0.0.0"
+         unpack="false"/>
+
+   <plugin
+         id="de.persosim.simulator"
+         download-size="0"
+         install-size="0"
+         version="0.0.0"/>
+
 </feature>
