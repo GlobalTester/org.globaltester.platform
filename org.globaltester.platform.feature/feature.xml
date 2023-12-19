@@ -114,12 +114,6 @@ to develop test suites for them.
          unpack="false"/>
 
    <plugin
-         id="org.globaltester.testspec.sample"
-         download-size="0"
-         install-size="0"
-         version="0.0.0"/>
-
-   <plugin
          id="org.globaltester.testspecification"
          download-size="0"
          install-size="0"
@@ -372,11 +366,13 @@ to develop test suites for them.
          version="0.0.0"
          unpack="false"/>
 
+<!--
    <plugin
          id="org.globaltester.lib.jaxws"
          download-size="0"
          install-size="0"
          version="0.0.0"/>
+-->
 
    <plugin
          id="org.eclipse.equinox.concurrent"
@@ -391,11 +387,5 @@ to develop test suites for them.
          install-size="0"
          version="0.0.0"
          unpack="false"/>
-
-   <plugin
-         id="de.persosim.simulator"
-         download-size="0"
-         install-size="0"
-         version="0.0.0"/>
 
 </feature>

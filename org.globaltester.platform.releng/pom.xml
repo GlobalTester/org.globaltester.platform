@@ -14,7 +14,9 @@
   <version>3.9.0-SNAPSHOT</version>
   <packaging>pom</packaging>
   <modules>
-    <module>../../org.globaltester.dev/org.globaltester.dev.tools</module>
+	<module>../../org.globaltester.parent/org.globaltester.parent.target</module>
+    <module>../../org.globaltester.lib.jaxws/org.globaltester.lib.jaxws</module>
+	<!-- <module>../../org.globaltester.dev/org.globaltester.dev.tools</module> -->
     <module>../../org.globaltester.base/org.globaltester.base</module>
     <module>../../org.globaltester.base/org.globaltester.base.doc</module>
     <module>../../org.globaltester.base/org.globaltester.base.test</module>
@@ -34,8 +36,7 @@
     <module>../../org.globaltester.cryptoprovider/org.globaltester.cryptoprovider.bc</module>
     <module>../../org.globaltester.cryptoprovider/org.globaltester.cryptoprovider.bc.legacy_1_46</module>
     <module>../../org.globaltester.junit/org.globaltester.junit</module>
-    <module>../../org.globaltester.lib.jmockit/org.globaltester.lib.jmockit</module>
-    <module>../../org.globaltester.lib.jaxws/org.globaltester.lib.jaxws</module>
+    <!-- <module>../../org.globaltester.lib.jmockit/org.globaltester.lib.jmockit</module> -->
     <module>../../org.globaltester.lib.json/org.globaltester.lib.json</module>
     <module>../../org.globaltester.lib.smartcardio/org.globaltester.lib.smartcardio</module>
     <module>../../org.globaltester.logging.logfileeditor/org.globaltester.logging.logfileeditor.ui</module>
@@ -69,7 +70,7 @@
     <module>../../org.globaltester.testrunner/org.globaltester.testrunner.test</module>
     <module>../../org.globaltester.testrunner/org.globaltester.testrunner.doc</module>
     <module>../../org.globaltester.testrunner/org.globaltester.testrunner.ui</module>
-    <module>../../org.globaltester.testspec.sample/org.globaltester.testspec.sample</module>
+    <!-- <module>../../org.globaltester.testspec.sample/org.globaltester.testspec.sample</module> -->
     <module>../../org.globaltester.testspecification/org.globaltester.testspecification</module>
     <module>../../org.globaltester.testspecification/org.globaltester.testspecification.test</module>
     <module>../../org.globaltester.testspecification/org.globaltester.testspecification.doc</module>
@@ -83,6 +84,6 @@
     <module>../../org.globaltester.lib.apache.xml/org.globaltester.lib.apache.xml</module>
     <module>../../org.globaltester.lib.domparser/org.globaltester.lib.domparser</module>	
     <module>../../org.globaltester.lib.xstream/org.globaltester.lib.xstream</module>	
-    <module>../../de.persosim.simulator/de.persosim.simulator</module>
+    <!-- <module>../../de.persosim.simulator/de.persosim.simulator</module> -->
   </modules>
 </project>
