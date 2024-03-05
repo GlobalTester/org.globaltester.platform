@@ -223,13 +223,6 @@ to develop test suites for them.
          unpack="false"/>
 
    <plugin
-         id="org.globaltester.cryptoprovider.bc.legacy_1_46"
-         download-size="0"
-         install-size="0"
-         version="0.0.0"
-         unpack="false"/>
-
-   <plugin
          id="org.mozilla.javascript"
          download-size="0"
          install-size="0"
