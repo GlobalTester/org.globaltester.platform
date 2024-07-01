@@ -2,19 +2,22 @@ Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
 Bundle-Name: GT Platform
 Bundle-SymbolicName: org.globaltester.platform;singleton:=true
-Bundle-Version: 3.9.0.qualifier
+Bundle-Version: 3.10.0.qualifier
 Bundle-Activator: org.globaltester.platform.Activator
-Bundle-RequiredExecutionEnvironment: JavaSE-1.8
+Bundle-RequiredExecutionEnvironment: JavaSE-17
 Bundle-ActivationPolicy: lazy
 Bundle-Vendor: secunet Security Networks AG
 Bundle-Localization: plugin
-Require-Bundle: org.eclipse.help.ui;bundle-version="4.0.100",
- org.eclipse.ui.ide,
+Require-Bundle: org.eclipse.ui.ide,
  org.eclipse.core.resources,
- org.eclipse.ui.cheatsheets;bundle-version="3.4.200",
+ org.eclipse.ui.cheatsheets,
  org.globaltester.platform.doc;resolution:=optional,
  org.globaltester.base,
- org.globaltester.control.soap;bundle-version="0.2.0"
+ org.globaltester.control.soap,
+ org.eclipse.osgi,
+ org.eclipse.ui.workbench,
+ org.eclipse.core.runtime
 Export-Package: org.globaltester.platform
+Automatic-Module-Name: org.globaltester.platform
 
 

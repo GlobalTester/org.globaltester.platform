@@ -1,11 +1,14 @@
 Manifest-Version: 1.0
 Bundle-ManifestVersion: 2
+Automatic-Module-Name: org.globaltester.platform.integrationtest
 Bundle-Name: GT Platform Integration Test
 Bundle-SymbolicName: org.globaltester.platform.integrationtest
-Bundle-Version: 3.9.0.qualifier
+Bundle-Version: 3.10.0.qualifier
 Bundle-Vendor: secunet Security Networks AG
 Fragment-Host: org.globaltester.platform
-Bundle-RequiredExecutionEnvironment: JavaSE-1.8
+Bundle-RequiredExecutionEnvironment: JavaSE-17
 Require-Bundle: org.junit,
- org.eclipse.swtbot.eclipse.finder;bundle-version="2.0.4",
- org.globaltester.swtbot;bundle-version="3.0.1"
+ org.eclipse.swtbot.eclipse.finder,
+ org.globaltester.swtbot,
+ org.eclipse.swt,
+ org.eclipse.core.runtime

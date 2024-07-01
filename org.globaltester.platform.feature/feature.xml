@@ -2,7 +2,7 @@
 <feature
       id="org.globaltester.platform.feature"
       label="GlobalTester Platform"
-      version="3.9.0.qualifier"
+      version="3.10.0.qualifier"
       provider-name="secunet Security Networks AG"
       plugin="org.globaltester.platform">
 
@@ -114,12 +114,6 @@ to develop test suites for them.
          unpack="false"/>
 
    <plugin
-         id="org.globaltester.testspec.sample"
-         download-size="0"
-         install-size="0"
-         version="0.0.0"/>
-
-   <plugin
          id="org.globaltester.testspecification"
          download-size="0"
          install-size="0"
@@ -223,13 +217,6 @@ to develop test suites for them.
 
    <plugin
          id="org.globaltester.cryptoprovider"
-         download-size="0"
-         install-size="0"
-         version="0.0.0"
-         unpack="false"/>
-
-   <plugin
-         id="org.globaltester.cryptoprovider.bc.legacy_1_46"
          download-size="0"
          install-size="0"
          version="0.0.0"
@@ -372,10 +359,26 @@ to develop test suites for them.
          version="0.0.0"
          unpack="false"/>
 
+<!--
    <plugin
          id="org.globaltester.lib.jaxws"
          download-size="0"
          install-size="0"
          version="0.0.0"/>
+-->
+
+   <plugin
+         id="org.eclipse.equinox.concurrent"
+         download-size="0"
+         install-size="0"
+         version="0.0.0"
+         unpack="false"/>
+
+   <plugin
+         id="org.globaltester.lib.smartcardio"
+         download-size="0"
+         install-size="0"
+         version="0.0.0"
+         unpack="false"/>
 
 </feature>
