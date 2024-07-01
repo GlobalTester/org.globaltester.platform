@@ -79,7 +79,6 @@
     <module>../../org.globaltester.lib.apache.fop/org.globaltester.lib.apache.fop</module>
     <module>../../org.globaltester.lib.apache.fop/org.globaltester.lib.apache.fop.test</module>
     <module>../../org.globaltester.lib.apache.xml/org.globaltester.lib.apache.xml</module>
-    <module>../../org.globaltester.lib.domparser/org.globaltester.lib.domparser</module>
     <module>../../org.globaltester.lib.xstream/org.globaltester.lib.xstream</module>
     <!-- <module>../../de.persosim.simulator/de.persosim.simulator</module> -->
   </modules>
