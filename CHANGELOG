@@ -10,7 +10,7 @@ Version 4.0.0 (09.04.2025)
 * Notable fixes in testcases
  * Implementation of new testspec versions
   * ICAO Part 3 Version 3.00
-  * BSI TR-03105-3.3 Version 1.4.1 RC 5
+  * BSI TR-03105-3.3 Version 1.4.1 RC 6
  * BSI TR-03105-3.3: Adapt test cases EAC2_ISO7816_H_33-36 to Smart-eID
  * BSI TR-03105-3.3: EAC2_ISO7816_P_4 correctly skip test steps
  * BSI TR-03105-3.3: Reorder EAC2_ISO7816_P testcases to ensure correct PIN unblocking
