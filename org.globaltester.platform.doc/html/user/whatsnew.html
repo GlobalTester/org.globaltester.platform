@@ -20,6 +20,7 @@
 				</ul>
 			</p>
 		</li>
+
 		<li> Implementation of new testspec versions
 			<p>
 				<ul>
@@ -28,6 +29,7 @@
 				</ul>
 			</p>
 		</li>
+
 		<li> Notable fixes in testcases
 			<p>
 				<ul>
@@ -48,6 +50,7 @@
 				</ul>
 			</p>
 		</li>
+
 		<li>Other changes
 			<p>
 				<ul>
@@ -58,6 +61,23 @@
 					<li> Update of several libraries </li>
 					<ul>
 						<li> BouncyCastle library has been switched to LTS branch </li>
+					</ul>
+				</ul>
+			</p>
+		</li>
+
+		<li>Known issues
+			<p>
+				<ul>
+					<li> BSI TR-03105-3.3 EAC2_ISO7816_T: Can only be executed using the JNA smartcard implementation (see SmartCardShell preferences) </li>
+					<li> Implementation differences to specification </li>
+					<ul>
+						<li> BSI TR-03105-3.3 EAC2_ISO7816_M_09-14: These tests use modified certificates to work around test specification problems </li>
+						<li> BSI TR-03105-3.3 EAC2_ISO7816_P_23: Test case not implemented since specification is unclear </li>
+						<li> BSI TR-03105-5.2 TS_PACE_1.1.2b: Test checks for reduced instead of full eID-CHAT in case the sample configuration is set accordingly </li>
+						<li> BSI TR-03105-5.2 TS_PACE_3.5.1a,b: No MSE: Set AT command is expected for this scenario </li>
+						<li> ISO 18013-4 SE_ISO7816_ReadEFSM_11-19, SE_ISO7816_SecBAP_41, SE_ISO7816_SelEFSM_11-19: Use EAC for datagroup access if needed </li>
+						<li> ICAO TR Part 3 ISO7816_O_46: Use EAC for datagroup access if needed </li>
 					</ul>
 				</ul>
 			</p>
