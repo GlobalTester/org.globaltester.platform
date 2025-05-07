@@ -12,7 +12,7 @@
 		<li> Major changes
 			<p>
 				<ul>
-					<li> Java 8 is no longer supported for running GlobalTester </li>
+					<li> Java 8 is no longer supported as runtime environment for GlobalTester </li>
 					<li> Remove Support for 32-bit only COMPRION CLT one driver and hardware </li>
 					<li> Support for Java 17 (tested with Eclipse Temurin JRE) </li>
 					<li> Eclipse platform update to version 4.31 </li>
@@ -25,7 +25,7 @@
 			<p>
 				<ul>
 					<li> ICAO Part 3 Version 3.00 </li>
-					<li> BSI TR-03105-3.3 Version 1.4.1 RC 6 </li>
+					<li> BSI TR-03105-3.3 Version 1.4.1 RC 7 (incl. CAPA Annex Version 1.0) </li>
 				</ul>
 			</p>
 		</li>
@@ -36,17 +36,17 @@
 					<li> BSI TR-03105-3.3: Adapt test cases EAC2_ISO7816_H_33-36 to Smart-eID </li>
 					<li> BSI TR-03105-3.3: EAC2_ISO7816_P_4 correctly skip test steps </li>
 					<li> BSI TR-03105-3.3: Reorder EAC2_ISO7816_P testcases to ensure correct PIN unblocking </li>
-					<li> BSI TR-03105-3.3: Implement CAPA related test cases </li>
+					<li> BSI TR-03105-3.3: Implement CAPA-related test cases </li>
 					<li> BSI TR-03105-5.2: Optionally check for reduced eID-CHAT in TS_PACE_1.1.2b </li>
 					<li> BSI TR-03105-5.2: Show correct test case ID in TS_PACE_2.5.1c </li>
 					<li> BSI TR-03105-5.2: Migrate TS_eID_5* tests to PersoSim-based simulation </li>
-					<li> BSI TR-03105-5.2: Fix an formatting issue with the MRZ in PersoSim-based test cases </li>
+					<li> BSI TR-03105-5.2: Fix a formatting issue with the MRZ in PersoSim-based test cases </li>
 					<li> ICAO Part 3: Add missing 3DES OIDs for test cases ISO_T_15-28 </li>
 					<li> ICAO Part 4: LDS_D_01 uses correct hash function (SHA-256) </li>
 					<li> ICAO Part 4: Correctly manipulate EF.SOD for LDS_D_09 </li>
 					<li> ICAO Part 4: Only manipulate status code for DG2 in ISO7816_F_04,06 </li>
 					<li> ISO18013-4: Correctly check sign fields in SE_LDS_DG1_019,020 </li>
-					<li> ISO18013-4: Correctly date field in SE_LDS_DG1_006 </li>
+					<li> ISO18013-4: Correct date field in SE_LDS_DG1_006 </li>
 				</ul>
 			</p>
 		</li>
@@ -60,7 +60,7 @@
 					<li> Fix exception while creating a new SampleConfig </li>
 					<li> Update of several libraries </li>
 					<ul>
-						<li> BouncyCastle library has been switched to LTS branch </li>
+						<li> BouncyCastle library has been switched to LTS branch (2.73.7 LTS) </li>
 					</ul>
 				</ul>
 			</p>
@@ -73,7 +73,6 @@
 					<li> Implementation differences to specification </li>
 					<ul>
 						<li> BSI TR-03105-3.3 EAC2_ISO7816_M_09-14: These tests use modified certificates to work around test specification problems </li>
-						<li> BSI TR-03105-3.3 EAC2_ISO7816_P_23: Test case not implemented since specification is unclear </li>
 						<li> BSI TR-03105-5.2 TS_PACE_1.1.2b: Test checks for reduced instead of full eID-CHAT in case the sample configuration is set accordingly </li>
 						<li> BSI TR-03105-5.2 TS_PACE_3.5.1a,b: No MSE: Set AT command is expected for this scenario </li>
 						<li> ISO 18013-4 SE_ISO7816_ReadEFSM_11-19, SE_ISO7816_SecBAP_41, SE_ISO7816_SelEFSM_11-19: Use EAC for datagroup access if needed </li>

@@ -1,7 +1,7 @@
-Version 4.0.0 (09.04.2025)
+Version 4.0.0 (08.05.2025)
 
 * Major changes
- * Java 8 is no longer supported for running GlobalTester
+ * Java 8 is no longer supported as runtime environment for GlobalTester
  * Remove Support for 32-bit only COMPRION CLT one driver and hardware
  * Support for Java 17 (tested with Eclipse Temurin JRE)
  * Eclipse platform update to version 4.31
@@ -10,21 +10,21 @@ Version 4.0.0 (09.04.2025)
 * Notable fixes in testcases
  * Implementation of new testspec versions
   * ICAO Part 3 Version 3.00
-  * BSI TR-03105-3.3 Version 1.4.1 RC 6
+  * BSI TR-03105-3.3 Version 1.4.1 RC 7 (incl. CAPA Annex Version 1.0)
  * BSI TR-03105-3.3: Adapt test cases EAC2_ISO7816_H_33-36 to Smart-eID
  * BSI TR-03105-3.3: EAC2_ISO7816_P_4 correctly skip test steps
  * BSI TR-03105-3.3: Reorder EAC2_ISO7816_P testcases to ensure correct PIN unblocking
- * BSI TR-03105-3.3: Implement CAPA related test cases
+ * BSI TR-03105-3.3: Implement CAPA-related test cases
  * BSI TR-03105-5.2: Optionally check for reduced eID-CHAT in TS_PACE_1.1.2b
  * BSI TR-03105-5.2: Show correct test case ID in TS_PACE_2.5.1c
  * BSI TR-03105-5.2: Migrate TS_eID_5* tests to PersoSim-based simulation
- * BSI TR-03105-5.2: Fix an formatting issue with the MRZ in PersoSim-based test cases
+ * BSI TR-03105-5.2: Fix a formatting issue with the MRZ in PersoSim-based test cases
  * ICAO Part 3: Add missing 3DES OIDs for test cases ISO_T_15-28
  * ICAO Part 4: LDS_D_01 uses correct hash function (SHA-256)
  * ICAO Part 4: Correctly manipulate EF.SOD for LDS_D_09
  * ICAO Part 4: Only manipulate status code for DG2 in ISO7816_F_04,06
  * ISO18013-4: Correctly check sign fields in SE_LDS_DG1_019,020
- * ISO18013-4: Correctly date field in SE_LDS_DG1_006
+ * ISO18013-4: Correct date field in SE_LDS_DG1_006
 
 * Other changes
  * Prove ePP/IDL/ePA: Allow selecting 4096 bit RSA keys on certificate preference page
@@ -32,17 +32,17 @@ Version 4.0.0 (09.04.2025)
  * Make caching of datagroups optional and disabled by default
  * Fix exception while creating a new SampleConfig
  * Update of several libraries
-  * BouncyCastle library has been switched to LTS branch
+  * BouncyCastle library has been switched to LTS branch (2.73.7 LTS)
 
 * Known issues
  * BSI TR-03105-3.3 EAC2_ISO7816_T: Can only be executed using the JNA smartcard implementation (see SmartCardShell preferences)
  * Implementation differences to specification
   * BSI TR-03105-3.3 EAC2_ISO7816_M_09-14: These tests use modified certificates to work around test specification problems
-  * BSI TR-03105-3.3 EAC2_ISO7816_P_23: Test case not implemented since specification is unclear
   * BSI TR-03105-5.2 TS_PACE_1.1.2b: Test checks for reduced instead of full eID-CHAT in case the sample configuration is set accordingly
   * BSI TR-03105-5.2 TS_PACE_3.5.1a,b: No MSE: Set AT command is expected for this scenario
   * ISO 18013-4 SE_ISO7816_ReadEFSM_11-19, SE_ISO7816_SecBAP_41, SE_ISO7816_SelEFSM_11-19: Use EAC for datagroup access if needed
   * ICAO TR Part 3 ISO7816_O_46: Use EAC for datagroup access if needed
+
 
 Version 3.9.0 (10.08.2023)
 
