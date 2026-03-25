@@ -3,7 +3,7 @@ Bundle-ManifestVersion: 2
 Automatic-Module-Name: org.globaltester.platform.integrationtest
 Bundle-Name: GT Platform Integration Test
 Bundle-SymbolicName: org.globaltester.platform.integrationtest
-Bundle-Version: 4.1.9.qualifier
+Bundle-Version: 4.1.10.qualifier
 Bundle-Vendor: secunet Security Networks AG
 Fragment-Host: org.globaltester.platform
 Bundle-RequiredExecutionEnvironment: JavaSE-17
