@@ -7,9 +7,87 @@
 <body>
 	<h2>What's new in GlobalTester</h2>
 
-	<h3>What's new in GlobalTester 4.1.10</h3>
+	<h3>What's new in GlobalTester 4.2.0</h3>
 	<ul>
-		<li>SNAPSHOT-RELEASE</li>
+		<li> Major changes
+			<p>
+				<ul>
+					<li> Certificate generation for chip tests (ePP, ePA, IDL) has been reworked </li>
+					<ul>
+						<li> Generation now always uses relative paths to make SampleConfigs more portable </li>
+						<li> Certificates are stored in folders by specification </li>
+						<li> Generation creates a backup of the current set of certificates on a re-run </li>
+						<li> Generation functionality based on key pairs is restored </li>
+						<li> Manually deleted certs directory no longer prevents certificate generation </li>
+						<li> Generating certificates with PSS-SHA512 now works for 2048 bit RSA keys </li>
+					</ul>
+				</ul>
+			</p>
+		</li>
+		<li> Notable fixes in testcases
+			<p>
+				<ul>
+					<li> BSI TR-03105-3.2: Migration certificate generation with NIST 521 bit curve had incorrect padding </li>
+					<li> BSI TR-03105-3.3: Fix EAC2_ISO7816_V reading security infos from EF.CardAccess instead of EF.CardSecurity </li>
+					<li> BSI TR-03105-3.3: Parsing of CA security infos was order dependent and could fail in specific constellations </li>
+					<li> BSI TR-03105-3.3 EID_DATA_B: Fix reference to B_23 in layer 7 EID_DATA_B suite file </li>
+					<li> BSI TR-03105-5.1: Fix length of EF.CVCA in some test cases </li>
+					<li> BSI TR-03105-5.1 PACE-GM/IM: Padding for nonce data objects could be incorrect </li>
+					<li> BSI TR-03105-5.1 DS/CSCA certificates: Corrected extensions </li>
+					<li> BSI TR-03105-5.1 ISO7816_E_10: Use correct DECV00001 trustpoint and clear up result expectation in dialog </li>
+					<li> BSI TR-03105-5.1 ISO7816_E_32,33,34: Modify validity dates </li>
+					<li> BSI TR-03105-5.1 ISO7816_G_16: Use two line MRZ </li>
+					<li> BSI TR-03105-5.1 LDS_H_10-14: Use actual plain BSI signatures according to the OIDs </li>
+					<li> BSI TR-03105-5.2 CFG_DFLT_EAC2: EF.CardSecurity incorrectly had PrivilegedTerminalInfo </li>
+					<li> BSI TR-03105-5.2: Fix errors regarding missing function 'getCardAccessPaceInfoOID' </li>
+					<li> BSI TR-03105-5.2 TS_PACE_1.3.1a-c: Failed to start the simulation </li>
+					<li> BSI TR-03105-5.2 TS_CA_1.2.1b-d: Fix InvalidKeySpecException </li>
+					<li> BSI TR-03105-5.2 TS_TA_1.1.3: Fixed incorrect negative result in some instances </li>
+					<li> BSI TR-03105-5.2 TS_TA_1.1.2, CA_1.1.2, CA_2.1.1, CA_2.2.1, Sig_1.1.1, Sig_1.2.1, Sig_1.3.1, Sig_2.1.2, Sig_2.2.1, Sig_2.2.2: Reference correct key files in dialog </li>
+					<li> BSI TR-03105-5.2 TS_Sig_5.3.1: Modify result dialog text </li>
+					<li> ICAO TR Part 3: Fix test order in layer 6 suite, run M/N last </li>
+					<li> ICAO TR Part 3 T_CERT_1: Expiry date has been corrected </li>
+					<li> ICAO TR Part 3 T_CERT_1_6: Now uses Secp128r1 curve when 160 bit curves are used for certificate keys </li>
+					<li> ICAO TR Part 3: Fix problems with CA standardized domain parameters </li>
+					<li> ICAO TR Part 3 ISO7816_P_23: Fix IllegalStateException </li>
+					<li> ICAO TR Part 3 ISO7816_P_84: Second secure messaging test command now correctly includes the checksum </li>
+					<li> ICAO TR Part 4: Some EF.CardAccess and DG.14 were inconsistent </li>
+					<li> ICAO TR Part 4 ISO7816_C_04i-p: Failed to start the simulation </li>
+					<li> ICAO TR Part 4 ISO7816_C_02,03: Fix exception when running with NIST-P 521 bit curve </li>
+					<li> ICAO TR Part 4 ISO7816_C_35: Use CFG.DFLT.PACE </li>
+					<li> ICAO TR Part 4 ISO7816_C_37,38: Remove CA security infos from EF.CardAccess </li>
+					<li> ICAO TR Part 4 LDS_D_09: Modify OID in encapContentInfo instead of in Signer-Infos </li>
+				</ul>
+			</p>
+		</li>
+		<li> Other changes
+			<p>
+				<ul>
+					<li> Opening log files stored in a statically configured directory now works </li>
+					<li> Line numbers for JavaScript code segments are printed in log files </li>
+					<li> Asserts on >= 64k bytes no longer crash the test execution </li>
+					<li> GlobalTester Platform contains the missing sample test specification </li>
+					<li> Encoding problems regarding newlines could prevent some log files from being opened </li>
+				</ul>
+			</p>
+		</li>
+		<li> Known issues
+			<p>
+				<ul>
+					<li> BSI TR-03105-3.3 EAC2_ISO7816_T: Can only be executed using the JNA smartcard implementation (see SmartCardShell preferences) </li>
+					<li> Implementation differences to specification </li>
+					<ul>
+						<li> BSI TR-03105-3.3 EAC2_ISO7816_M_09-14: These tests use modified certificates to work around test specification problems </li>
+						<li> BSI TR-03105-5.2 TS_PACE_1.1.2b: Test checks for reduced instead of full eID-CHAT in case the sample configuration is set accordingly </li>
+						<li> BSI TR-03105-5.2 TS_PACE_3.5.1a,b: No MSE: Set AT command is expected for this scenario </li>
+						<li> ISO 18013-4 SE_ISO7816_ReadEFSM_11-19, SE_ISO7816_SecBAP_41, SE_ISO7816_SelEFSM_11-19: Use EAC for datagroup access if needed </li>
+						<li> ICAO TR Part 3 ISO7816_O_46: Use EAC for datagroup access if needed </li>
+						<li> ICAO TR Part 4 ISO7816_H_93: Test cannot be implemented, EF.CardSecurity hash is never stored in EF.SOD </li>
+						<li> ICAO TR Part 4 ISO7816_C_36: Test cannot be implemented, the expected PACE abort cannot be caused by the described DG.14 change, it is only readable after PACE </li>
+					</ul>
+				</ul>
+			</p>
+		</li>
 	</ul>
 
 	<h3>What's new in GlobalTester 4.0.0</h3>
