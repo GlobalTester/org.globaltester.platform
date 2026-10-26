@@ -9,6 +9,17 @@ Version 4.2.1 (4.11.2026)
  * Fix paths used for generation of test data for inspection system tests
  * Passport tests can use MRZ with document number extension
 
+* Known issues
+ * BSI TR-03105-3.3 EAC2_ISO7816_T: Can only be executed using the JNA smartcard implementation (see SmartCardShell preferences)
+ * Implementation differences to specification
+  * BSI TR-03105-3.3 EAC2_ISO7816_M_09-14: These tests use modified certificates to work around test specification problems
+  * BSI TR-03105-5.2 TS_PACE_1.1.2b: Test checks for reduced instead of full eID-CHAT in case the sample configuration is set accordingly
+  * BSI TR-03105-5.2 TS_PACE_3.5.1a,b: No MSE: Set AT command is expected for this scenario
+  * ISO 18013-4 SE_ISO7816_ReadEFSM_11-19, SE_ISO7816_SecBAP_41, SE_ISO7816_SelEFSM_11-19: Use EAC for datagroup access if needed
+  * ICAO TR Part 3 ISO7816_O_46: Use EAC for datagroup access if needed
+  * ICAO TR Part 4 ISO7816_H_93: Test cannot be implemented, EF.CardSecurity hash is never stored in EF.SOD
+  * ICAO TR Part 4 ISO7816_C_36: Test cannot be implemented, expected PACE abort can not be caused by the described DG.14 change, it is only readable after PACE
+
 
 Version 4.2.0 (24.06.2026)
 
