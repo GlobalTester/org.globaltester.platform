@@ -8,6 +8,7 @@ Version 4.2.1 (4.11.2026)
 * Other changes
  * Fix paths used for generation of test data for inspection system tests
  * Passport tests can use MRZ with document number extension
+ * Use a fixed time zone when generating certificates for chip tests
 
 * Known issues
  * BSI TR-03105-3.3 EAC2_ISO7816_T: Can only be executed using the JNA smartcard implementation (see SmartCardShell preferences)
